@@ -5,5 +5,9 @@ def main() {
     )
   ) {
     use_sec("mengen")
+    use_sec("mengen_umformungen")
+    use_sec("partitionen")
+    use_sec("kartesische_produkte")
+    use_sec("relationen")
   }
 }

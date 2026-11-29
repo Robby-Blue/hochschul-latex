@@ -1,0 +1,63 @@
+\documentclass{article}
+\usepackage{/globals/math}
+\usepackage{/globals/anki}
+\ankiprefix{relationen}
+\ankitopic{Relationen}
+\ankishow
+\begin{document}
+\section{Relationen} 
+Eine Relation $R$ zwischen einer Quellmenge $A$ und einer Zielmenge $B$ ist eine Teilmenge von $A \times B$, dessen Elemente alle ein bestimmtes Prädikat erfüllt.
+\[
+ R = {(a,b) \in A \times B \dvert P(a,b)}
+\]
+\ankinote{definition}{Definition}{Teilmenge vom kartesischen Produkt von Quellmenge, Zielmenge, für welches Prädikat erfüllt ist}
+
+\subsection{Darstellung}
+\begin{description}
+ \item[Relationentafel] Ähnlich zu einer Kreuztabelle werden die Elemente der Quellmenge als Zeilenüberschriften und die Elemente der Zielmenge als Spaltenüberschriften genutzt; die Zellen geben an ob das dazugehörige Tupel in der Relation ist.
+ \item[Binärmatrix] Sind beide Mengen geordnet, so können die Überschriften weggelassen werden; mit einsen und nullen kann eine Matrix gebildet werden.
+ \item[Relationengraph] Die Elemente der Mengen werden als Knoten aufgezeichnet, für jedes Tupel wird ein Pfeil gezeichnet, vom Knoten der ersten Elementes zum Knoten des zweiten Elementes.
+\end{description}
+\ankinote{arten}{Arten}{Relationentafel, Binärmatrix, Relationengraph}
+\ankinote{relationentafel}{Relationentafel}{Kreuztabelle, Quell Zeilen, Ziel Spalten, Zelle ob in Relation ist}
+\ankinote{binärmatrix}{Binärmatrix}{Relationentafel, ohne Überschriften, wenn geordnet}
+\ankinote{relationengraph}{Relationengraph}{Elemente der Knoten, Tupel als Pfeil, 1->2}
+
+\subsection{Eigenschaften}
+Für Relationen von $M^2$ können bestimmte Eigenschaften definiert werden.
+\begin{description}
+ \item[Reflexivität] Eine Relation ist reflexiv wenn jedes Element mit sich selbst in Relation steht; wenn für alle Elemente das Prädikat wahr ist wenn zwei mal die gleiche Variable eingesetzt wird.
+\[
+ \forall m \in M (m,m) \in R
+\]
+ \item[Irreflexivität] Kein Element steht mit sich selbst in Relation; wenn für kein einziges Element das Prädikat wahr ist wenn zwei mal die gleiche Variable eingesetzt wird.
+\[
+ \forall m \in M (m,m) \notin R
+\]
+ \item[Symmetrie] Eine Relation ist symmetrisch wenn alle Relationen umgekehrt werden können; wenn für jedes wahre Prädikat die Variablen vertauscht werden können und es wahr bleibt.
+\[
+ \forall (a,b) \in M ((a,b) \in R \implies (b,a) \in R)
+\]
+ \item[Asymmetrie] Keine zwei Elemente stehen gegenseitig in Relation zueinander.
+\[
+ \forall (a,b) \in M ((a,b) \in R \implies (b,a) \notin R)
+\]
+ \item[Antisymmetrie] Asymmetrie, aber Elemente dürfen zu sich selbst in Relation stehen.
+\[
+ \forall (a,b) \in M ((a,b) \in R \land (b,a) \in R \implies (a \leqv b))
+\]
+ \item[Transitivität] Dass wenn es eine Relation zwischen $a$ und $b$ gibt und es eine Relation zwischen $b$ und $c$ gibt, dass es dann auch eine Relation zwischen $a$ und $c$ geben muss.
+\[
+ \forall (a,b,c) \in M ((a,b) \in R \land (b,c) \in R \implies (a,c) \in R)
+\]
+\end{description}
+\ankinote{eigenschaften-anzahl}{Eigenschaften Anzahl}{6}
+\ankinote{eigenschaften}{Eigenschaften}{reflexiv, irreflexiv, symmetrisch, asymmetrisch, antisymmetrisch, transitiv}
+\ankinote{reflexiv}{reflexiv}{Jedes Element mit sich selbst}
+\ankinote{irreflexiv}{irreflexiv}{Kein Element mit sich selbst}
+\ankinote{symmetrisch}{symmetrisch}{Jeder Pfeil gegenteilig}
+\ankinote{asymmetrisch}{asymmetrisch}{Kein Pfeil gegenteilig}
+\ankinote{antisymmetrisch}{antisymmetrisch}{Kein Pfeil Gegentailig, außer mit selbst erlaubt}
+\ankinote{transitiv}{transitiv}{(a,b) und (b,c) => (a,c)}
+
+\end{document}
