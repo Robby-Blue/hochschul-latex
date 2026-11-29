@@ -17,5 +17,8 @@ def main() {
     use_sec("programmiersprachen")
     use_sec("algorithmen")
     use_sec("programmierkonzepte")
+    use_sec("listen")
+    use_sec("suchen")
+    use_sec("bäume")
   }
 }

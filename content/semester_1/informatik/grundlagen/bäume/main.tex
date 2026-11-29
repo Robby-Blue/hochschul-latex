@@ -1,0 +1,41 @@
+\documentclass{article}
+\usepackage{/globals/code}
+\usepackage{/globals/anki}
+\ankiprefix{bäume}
+\ankitopic{Bäume}
+\ankishow
+\begin{document}
+\section{Bäume}
+Ein Baum ist wie eine erweitete verkettete Liste; mit dem unterschied, dass jedes Element auf mehrere Elemente zeigen kann. Es gibt somit mehrere Pfade den Baum zu travesieren.
+\ankinote{aufbau}{Aufbau}{Wie vekettete Liste, mehrere Kinder}
+
+Die Elemente heißen \emph{Knoten}, die Verbindungen \emph{Kanten}. \emph{Blätter} sind kinderklose Knoten. Die \emph{Höhe} ist die länge des längsten Pfades.
+
+\emph{Entartete Bäume} sich Bäume dessen Knoten höchstens ein Kind haben, \emph{balancierte Bäume} sind Bäume dessen alle Pfade möglichst gleich lang sind.
+\ankinote{arten}{Arten}{Entartet (ein Kind), balanciert}
+
+\subsection{Binäre Bäume}
+Knoten von Binäre Bäume haben maximal zwei Kinder; ein linkes Kind und ein rechtes Kind.
+ 
+\subsection{Binäre Suchbäume}
+Für jeden Knoten eines binären Suchbaums ist der Wert des linken Kindes kleiner als der Wert des Knotens und der Wert des rechten Kindes größer als der Wert der Knotens.
+\ankinote{bin}{Binäre Suchbäume}{links kleiner, rechts größer}
+
+Elemente können gesucht, hinzugefügt und entfernt werden, trivial. Diese Operationen sind im Durchschnitt alle logarithmisch.
+
+Bäume können traversiert werden, in unterschiedlichen Reihenfolgen.
+\begin{description}
+ \item[breadth-first] Es werden alle Knoten der gleichen Ebene besucht, von links nach rechts.
+\ankinote{breadth-first}{breadth-first}{Knoten einer Ebene, links nach rechts}
+ \item[depth-first] Es wird jeder Teilbaum, so tief wie möglich, nacheinander besucht. Dabei kann unterschieden werden in welcher Reihenfolge die Teilbäume betrachtet werden.
+\ankinote{depth-first}{depth-first}{Teilbaum}
+ \begin{description}
+  \item[pre-order] Wurzel, linkes Kind, rechtes Kind
+\ankinote{pre-order}{pre-order}{Wurzel, links, rechts}
+  \item[post-order] linkes Kind, rechtes Kind, Wurzel
+\ankinote{post-order}{post-order}{links, rechts, Wurzel}
+  \item[in-order] linkes Kind, Wurzel, rechtes Kind
+\ankinote{in-order}{in-order}{links, Wurzel, rechts}
+ \end{description}
+\end{description}
+\end{document}

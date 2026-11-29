@@ -1,0 +1,25 @@
+\documentclass{article}
+\usepackage{/globals/code}
+\usepackage{/globals/anki}
+\ankiprefix{suchen}
+\ankitopic{Suchen}
+\ankishow
+\begin{document}
+\section{Suchen} 
+Beim Suchen wird eine gegebene Liste an Elementen nach einem Element dursucht welches einen bestimmten Wert hat oder für das ein bestimmtes Prädikat gilt.
+
+\subsection{Lineare Suche}
+Der einfachste Weg eine Suche zu implementieren ist eine lineare, sequentielle Suche. Hier werden alle Elemente, bei \ilsourcecode{0} angefangen, durchsucht, bis das Element gefunden wurde. Dementsprechend hatte eine Suche dieser Art eine lineare Komplexität.
+
+\subsection{Binäre Suche}
+Wenn bereits bekannt ist dass das Array basierend auf dem Attribut nach dem wir Suchen sortiert ist können der transitivität nach mehrere Elemente auf einmal übersprungen werden.
+
+Es werden zwei Variablen initialisiert, \ilsourcecode{first = 0} und \ilsourcecode{last = len - 1}. Es wird am Mittelpunkt der beiden Grenzen, bei \ilsourcecode{mid = (first + last) / 2} gesucht; ist der dortige Wert der gesucht Wert, ist die Suche zuende. Ist der dortige Wert kleiner als der gesuchte Wert, kann der gesuchte Wert nicht vor \ilsourcecode{mid} sein, also ist mindestens \ilsourcecode{first = mid + 1}. Aus dem gleichen Grund ist, wenn der dortige Wert größer als der gesuchte Wert ist, \ilsourcecode{last = mid - 1}.
+\ankinote{mid}{mid}{floor((first+last) / 2)}
+\ankinote{update}{Update}{first = mid + 1, last = mid - 1}
+
+Dies wird wiederholt, bis es der Wert gefunden wurde oder es keinen Sinnvollen \ilsourcecode{mid} zwischen \ilsourcecode{first} und \ilsourcecode{last} mehr gibt (wenn \ilsourcecode{first > last}).
+\ankinote{ende}{Ende}{first > last}
+
+Weil bei jedem Schritt die hälfe der Elemente übersprungen wird, wächst der Algorithmus um nur einen Schritt bei jeder verdopplung der Länge des Arrays; die binäre Suche hat eine logarithmische Komplexität.
+\end{document}

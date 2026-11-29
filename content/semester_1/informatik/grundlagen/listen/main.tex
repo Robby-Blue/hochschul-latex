@@ -2,11 +2,11 @@
 \usepackage{/globals/code}
 \usepackage{/globals/anki}
 \ankiprefix{datenstrukturen}
-\ankitopic{Datenstrukturen}
+\ankitopic{Listen}
 \ankishow
 \begin{document}
-\section{Datenstrukturen} 
-Eine Datenstruktur ist ein Datentyp der aus mehreren unterschiedlichen Datentypen und Operationen besteht.
+\section{Listen} 
+Listen speichern mehrere Elemente.
 
 \subsection{Verkettete Listen} 
 Eine verkettete Liste stellt eine Liste an Werten dar, ähnlich wie ein Array, ist aber, im Gegensatz zum Array, in der Länge dynamisch.
@@ -24,7 +24,7 @@ Zudem gibt es doppelte Verkettungen; hier zeigt jedes Element auch auf das vorhe
 Ein Stapel speichert auch eine Liste an Elementen. Die Besonderheit liegt aber darin, dass nur das letzte (oberste) Element verändert werden kann; es kann ein Element auf den Stapel drauf gelegt werden (\ilsourcecode{push()}), oder das oberste Element vom Stapel heruntergenommen werden (\ilsourcecode{pop()}). Somit folgt es dem \emph{LIFO} (\emph{Last in, first out}) Prinzip.
 \ankinote{stack}{Stapel}{LIFO; nur push, pop das oberste Element}
 
-Es gibt mehrere Wege sie zu implementieren
+Es gibt mehrere Wege sie zu implementieren.
 \begin{description}
  \item[Arrays] Stapel bestimmter maximalen größen können einfach mit Arrays implementiert werden; ein Positionszeiger speichert den Index des zurzeitigen Elements, dieser wird bei einem \ilsourcecode{push()} inkrementiert und bei einem \ilsourcecode{pop()} dekrementiert, wobei jeweils der Wert geschrieben oder gelesen wird.
 \ankinote{stack-arr}{Stapel durch Array}{Zeiger, inkrementieren, dekrementieren}
