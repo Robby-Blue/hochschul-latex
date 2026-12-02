@@ -65,4 +65,32 @@ SELECT COUNT(*) FROM Tabellenname;
 \end{sourcecode}
 Gleiches gilt für \ilsourcecode[sql]{AVG(Spaltenname)}, \ilsourcecode[sql]{SUM(Spaltenname)}, \ilsourcecode[sql]{MIN(Spaltenname)} und \ilsourcecode[sql]{MAX(Spaltenname)}.
 \ankinote{funktionen}{Funktionen}{COUNT, AVG, SUM, MIN, MAX}
+
+\subsection{\ilsourcecode[sql]|UPDATE|}
+Mit \ilsourcecode[sql]|UPDATE| können Daten aus bereits existierenden Datensätzen verändert werden.
+\begin{sourcecode}{sql}
+UPDATE Tabellenname SET Spaltenname1 = wert1, Spaltenname2 = wert2 WHERE bedingung;
+\end{sourcecode}
+\ankinote{update}{Update}{UPDATE Tabellenname SET Spaltenname1 = wert1, Spaltenname2 = wert2 WHERE bedingung;}
+
+\subsection{\ilsourcecode[sql]|DELETE|}
+Mit \ilsourcecode[sql]|DELETE| können bestimmte Datensätzen einer Tabelle gelöscht werden.
+\begin{sourcecode}{sql}
+DELETE FROM Tabellenname WHERE bedingung;
+\end{sourcecode}
+\ankinote{}{}{}
+
+\subsection{\ilsourcecode[sql]|TRUNCATE|}
+Mit \ilsourcecode[sql]|TRUNCATE| können alle Datensätzen einer Tabelle gelöscht werden.
+\begin{sourcecode}{sql}
+TRUNCATE TABLE Tabellenname;
+\end{sourcecode}
+\ankinote{truncate}{Truncate}{TRUNCATE TABLE Tabellenname; -- alle Datensätze}
+
+\subsection{\ilsourcecode[sql]|DROP|}
+Mit \ilsourcecode[sql]|DROP| können ganze Tabellen gelöscht werden.
+\begin{sourcecode}{sql}
+DROP TABLE Tabellenname;
+\end{sourcecode}
+\ankinote{drop}{Drop}{DROP TABLE Tabellenname;}
 \end{document}

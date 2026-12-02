@@ -1,0 +1,41 @@
+\documentclass{article}
+\usepackage{/globals/de}
+\usepackage{/globals/anki}
+\ankiprefix{entwicklungsmethoden}
+\ankitopic{Entwicklungsmethoden}
+\ankishow
+\begin{document}
+\section{Methoden}
+Es gibt unterschiedliche Methoden um Software im Team zu entwickeln.
+
+\subsection{Wasserfall}
+Beim Wasserfallmodell wird jeder Schritt, von der Anforderungserhebung, der Konzeptionierung, der Implementierung, dem Testen und dem Einführen genau ein mal durchgegangen.
+
+Dabei können Probleme oftmals nur spät erkannt und behoben werden, Kunden werden zu wenig eingebunden.
+
+Deshalb kann verucht werden das gleiche Modell wiederholend, iterativ durchzugehen, zuerst als Prototyp.
+\ankinote{wasserfall}{Wasserfall}{Schritte ein mal, vielleicht ein paar mal}
+\ankinote{wasserfall-s}{Wasserfall Schritte}{Anforderungserhebung, Konzeptionierung, Implementierung, Testen, Einführen, Wartung}
+\ankinote{wasserfall-p}{Wasserfall Probleme}{Kein Kundenkontakt, Probleme spät finden}
+
+\subsection{Agil}
+Diese Phasen werden iterativ mit funktionierender Software und engem Kundenkontakt wiederholt. So kann direkt besser priorisiert und direkt auf Probleme eingegangen werden.
+\ankinote{agil}{Agil}{Iterativ, Inkrementiv, mit Kundenkontakt}
+
+\subsection{DevOps}
+Code wird kontinuierlich gemerged, dabei CI/CD nach automatisiert getestet und dauerhauft ausgeliefert. Hier wird die Entwicklung und der Betrieb vermischt, \textquote{you build it, you run it}.
+\ankinote{devops}{DevOps}{CI/CD, mergen, testen, ausliefern. You build it, you run it}
+
+Das basiert auf 5 Grundprinzipien.
+\begin{description}
+ \item[\acr{C}ulture] Eine vertrauensbasierte Zusammenarbeit.
+ \item[\acr{A}utomation] Automatisierung von wiederholten Arbeitsvorgängen, wie den Tests.
+ \item[\acr{L}ean Management] Management mit Optimierung, Transparenz, ohne Verschwendung.
+ \item[\acr{M}easurement] Messen von relevanten Applikations- und Prozessdaten, zur Verbesserung.
+ \item[\acr{S}haring] Bereitschaft, Wissen zu teilen.
+\end{description}
+\ankinote{devops-p}{DevOps Prinzipien}{Culture, Automation, Lean Management, Measurement, Sharing}
+\ankinote{devops-c}{DevOps Culture}{Vertrauensbasierte Zusammenarbeit}
+\ankinote{devops-lean}{DevOps Lean Management}{Keine Verschwendung, Transparenz, Optimierung}
+
+\end{document}
