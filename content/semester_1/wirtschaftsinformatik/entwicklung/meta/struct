@@ -1,0 +1,10 @@
+def main() {
+  document(
+    titlepage=titlepage(
+      title="Entwicklung",
+    )
+  ) {
+    use_sec("methoden")
+    use_sec("software")
+  }
+}

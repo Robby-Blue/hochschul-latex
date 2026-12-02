@@ -1,0 +1,10 @@
+def main() {
+  document(
+    titlepage=titlepage(
+      title="Künstliche Intelligenz",
+    )
+  ) {
+    use_sec("hype")
+    use_sec("arten")
+  }
+}
