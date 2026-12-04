@@ -1,0 +1,9 @@
+def main() {
+  document(
+    titlepage=titlepage(
+      title="Konzepte",
+    )
+  ) {
+    use_sec("rekursion")
+  }
+}

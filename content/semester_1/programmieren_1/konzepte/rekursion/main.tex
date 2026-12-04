@@ -1,0 +1,39 @@
+\documentclass{article}
+\usepackage{/globals/de}
+\usepackage{/globals/anki}
+\ankishow
+\ankiprefix{rekursion}
+\ankitopic{Rekursion}
+\begin{document}
+\section{Rekursion}
+Rekursion bezeichnet einen Vorgang, der sich selbst enthält. Beim Programmieren ist damit \idr gemeint, dass eine Methode sich selbst aufruft.
+
+Die Ausführung eines rekursiven Prozesses kann in drei Phasen eingeteilt werden;
+\begin{description}
+ \item[Rekursiver Abstieg] Die Methode ruft sich weiter selbst auf.
+\ankinote{abstieg}{Rekursiver Abstieg}{Methoden aufrufen}
+ \item[Rekursionsende] Das Basisszenario wurde erreicht, die Methode wird nicht wieder weiter aufgerufen. 
+\ankinote{ende}{Rekursionsende}{Termination, base case erreicht}
+ \item[Rekursiver Aufstieg] Die aufgerufenen Methoden werden beendet, die Methodenergebnisse werden alle weiterverwendet.
+\ankinote{aufstieg}{Rekursiver Aufstieg}{Methoden werden beendet}
+\end{description}
+\ankinote{phasen}{Phasen}{Abstieg, Ende, Aufstieg}
+
+\subsection{Arten}
+Rekursive Methoden können anhand von zwei Kriterien kategorisiert werden;
+\begin{description}
+ \item[Linearität]
+ \begin{description}
+  \item[linear] Jeder Methodenaufruf ruft die gleiche Methode höchstens ein weiteres mal auf.
+  \item[nicht-linear] Die Methode ruft sich selbst mehr als ein mal auf.
+ \end{description}
+\ankinote{linearität}{Linearität}{linear (jeder Aufruf einen weiteren), nicht-linear (Aufruf mehrere weitere)}
+ \item[direktheit]
+ \begin{description}
+  \item[direkt] Die Methode ruft sich selbst direkt auf.
+  \item[indirekt] Die Methode ruft eine andere Methode auf, welche wiederum die erste Methode aufruft.
+ \end{description}
+\ankinote{direktheit}{Direktheit}{direkt (sich selbst), indirekt (a -> b -> a)}
+\end{description}
+
+\end{document}

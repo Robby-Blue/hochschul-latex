@@ -1,7 +1,7 @@
 def main() {
   document(
     titlepage=titlepage(
-      title="Grundlagen",
+      title="Grundlagen Java",
     )
   ) {
     use_sec("helloworld")
