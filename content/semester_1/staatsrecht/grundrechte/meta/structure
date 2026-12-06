@@ -1,0 +1,9 @@
+def main() {
+  document(
+    titlepage=titlepage(
+      title="Grundrechte",
+    )
+  ) {
+    use_sec("funktionen")
+  }
+}
