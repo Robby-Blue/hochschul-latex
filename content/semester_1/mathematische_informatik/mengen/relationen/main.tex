@@ -60,4 +60,19 @@ Für Relationen von $M^2$ können bestimmte Eigenschaften definiert werden.
 \ankinote{antisymmetrisch}{antisymmetrisch}{Kein Pfeil Gegentailig, außer mit selbst erlaubt}
 \ankinote{transitiv}{transitiv}{(a,b) und (b,c) => (a,c)}
 
+\subsection{Relationsarten}
+\begin{description}
+ \item[Äquivalenzrelationen] Eine Relation $R \subseteq M^2$ ist eine Äquivalenzrelation wenn sie reflexiv, symmetrisch und transitiv ist. Dabei werden Elemente in klassifiziert, in unterschiedliche Klassen. Alle Elemente einer Klassen teilen die Eigenschaft von der das Prädikat handelt. So kann eine Partition gebildet werden.
+\ankinote{äquivalenz}{Äquivalenzrelationen}{reflexiv, symmetrisch, transitiv; Klassen, als Partition, nach Eigenschaft}
+ \item[Ordnungsrelationen] ~
+ \begin{description}
+  \item[Halbordnung] Eine Halbordnung ist eine Relation die reflexiv, antisymmetrisch und transitiv ist. Elemente können direkte Vorgänger und Nachfolger haben.
+\ankinote{halbordnung}{Halbordnung}{reflexiv, antisymmetrisch, transitiv; Elemente haben Vorgänger, Nachfolger}
+  \item[Totalordnung] Eine Totalordnung ist eine Halbordnung bei der alle möglichen zwei Elemente in Relation zueinander stehen.
+\[
+ \forall a, b \in M ((a,b) \in R \lor (b,a) \in R)
+\]
+\ankinote{totalordnung}{Totalordnung}{Halbordnung, aber jedes Element steht mit jedem in Relation}
+ \end{description}
+\end{description}
 \end{document}

@@ -1,0 +1,50 @@
+\documentclass{article}
+\usepackage{hyperref}
+\usepackage{/globals/code}
+\usepackage{/globals/anki}
+\usepackage{/globals/boxes}
+\ankiprefix{sortieren}
+\ankitopic{Sotieren}
+\ankishow
+\begin{document}
+\section{Sortieralgorithmen} 
+Sortieralgorithmen nehmen ein Array an vergleichbaren Elementen an, vergleichen und tauschen sie und bringen die Elemente in die richtige Reihenfolge.
+
+\subsection{Bubble Sort I}
+\zreference{\href{https://www.youtube.com/watch?v=k4RRi_ntQc8}{The Bubble Sort would the wrong way to go}}
+Es gibt zwei Zählervariablen; \ilsourcecode{i} zählt von $0$ bis $n-1$, \ilsourcecode{j} zählt von $i+1$ bis $n$.
+\ankinote{bubble1}{Bubble Sort I}{i=0..n-1; j=i+1..n}
+
+Wenn das Element an Position \ilsourcecode{i} größer ist als das an \ilsourcecode{j}, so werden sie getauscht.
+
+Somit wird immer das linkeste unsortierteste Element (\ilsourcecode{i}) mit jedem Element rechts davon (\ilsourcecode{j}) verglichen, so dass nach dem \ilsourcecode{i}ten durchgang das \ilsourcecode{i}. kleinste Element an Position \ilsourcecode{i} gebracht.  
+\ankinote{bubble1-exp}{Bubble Sort I Erklärung}{Immer ein kleinstes Element nach links, dabei jedes kleinstes Tauschen}
+
+\subsection{Bubble Sort II}
+Es gibt zwei Zählervariablen; \ilsourcecode{i} zählt von $0$ bis $n-1$, \ilsourcecode{j} zählt von $n-1$ bis $i$.
+\ankinote{bubble2}{Bubble Sort II}{i=0..n-1; j=n-1..i}
+
+Wenn das Element an Position \ilsourcecode{j-1} größer ist als das an \ilsourcecode{j}, so werden sie getauscht.
+
+Somit werden immer von rechts nach links, bis zu dem bereich der bereits sortieren Elementen, alle zwei direkt nebeneinanderstehenden Elementpaare verglichen.
+\ankinote{bubble2-exp}{Bubble Sort II Erklärung}{Immer ein kleinstes Element nach links, von rechts, größere nach rechts}
+
+\subsection{Selection Sort}
+Es gibt zwei Zählervariablen; \ilsourcecode{i} zählt von $0$ bis $n-1$, \ilsourcecode{j} zählt von $i+1$ bis $n$.
+
+Die innere Schleife such einfach nur nach dem Index der nächsten kleinsten Zahl. Während der Suche wird nichts getauscht. Nach der Suche wird das kleinste Element mit \ilsourcecode{i} getauscht.
+\ankinote{selection}{Selection Sort}{i=0..n-1,j=i+1..n; ein kleinstes gesucht, ohne tauschen. Dann tauschen}
+
+\subsection{Quick Sort}
+Das Array wird in zwei Hälften sortiert. Diese beiden hälften werden rekursiv weiter sortiert.
+
+Das erste Element wird als Pivotelement genommen; es wird genutzt um die anderen Elemente in zwei Hälften einzuteilen. Elemente die kleiner als das Pivotelement sind werden in die linke Hälfte eingeteilt, Elemente die größer als das Pivotelement sind kommen in die rechte Hälfte.
+
+Anfangs wird \ilsourcecode{i=1} und \ilsourcecode{j=n-1} gesetzt. \ilsourcecode{i} bewegt sich nach rechts bis eine Zahl gefunden wird die getauscht werden muss, also eine Zahl die größergleich das Pivotelement ist. Ähnlich bewegt sich \ilsourcecode{j} nach links, bis es eine Zahl findet die kleinergleich das Pivotelement ist.
+
+Sobald beide Zeiger Zahlen gefunden haben die getauscht werden müssen, werden sie getauscht.
+
+Sobald \ilsourcecode{i<=j} wird das Pivotelement mit \ilsourcecode{j} getauscht.
+\ankinote{qs}{Quick Sort}{Erste Elem als Pivot, i=1, j=n-1, immer bewegen bis tauschbares Elem, wenn tauschen. Wenn kreuzen, Pivot und j tauschen}
+
+\end{document}

@@ -1,0 +1,49 @@
+\documentclass{article}
+\usepackage{/globals/math}
+\usepackage{/globals/anki}
+\ankiprefix{funktionen}
+\ankitopic{Funktionen}
+\ankishow
+\begin{document}
+\section{Funktionen}
+Eine Funktion, auch Abbildung genannt, $f \colon X \to Y$ ist eine Relation $f \subseteq X \times Y$ wobei jedes Element aus $X$ mit genau einem Element in Relation steht.
+\ankinote{def}{Definition}{Alle Elemente Definitionsmenge genau eine Relation}
+\begin{description}
+ \item[linkstotal] Jedes Element aus $X$ steht mit mindestens einem Element aus $Y$ in Relation.
+\ankinote{linkstotal}{linkstotal}{jedes X mit min einem Y}
+ \item[rechtseindeutig] Jedes Element aus $X$ steht mit höchstens einem Element aus $Y$ in Relation.
+\ankinote{rechtseindeutig}{rechtseindeutig}{Jedes X mit höchstens einem Y}
+\end{description}
+
+\subsection{Zahlen}
+Sind $X$ und $Y$ Zahlenmengen, so kann eine Funktionsgleichung angegeben werden.
+\begin{description}
+ \item[Funktionswert] $f(x)$
+ \item[Definitionsmenge] Die Menge in der die Funktion definiert ist, $X$.
+\ankinote{defmenge}{Definitionsmenge}{X}
+ \item[Zielmenge] Die Menge der möglichen Ergebnisse, $Y$.
+\ankinote{zielmenge}{Zielmenge}{Y}
+ \item[Bild] Alle Funktionswerte.
+\[
+ f(X) = \{f(x) \dvert x \in X\} \subseteq Y
+\]
+\ankinote{bild}{Bild}{Menge aller Funktionswerte}
+ \item[Urbild] Alle Werte aus $X$ die einen bestimmten Funktionswert haben.
+\[
+ f^{-1}(y) = \{x \in X \dvert f(x) = y\} \subseteq Y
+\]
+\ankinote{urbild}{Urbild}{Alle Werte aus X mit einem bestimmten Funktionswert}
+\end{description}
+
+\subsection{Eigenschaften}
+\begin{description}
+ \item[Injektiv] Jedes Element der Zielmenge hat höchstens ein Urbild; nur ein passendes Element aus der Definitionsmenge. Keine zwei $x$ haben das gleiche $f(x)$.
+\ankinote{injektiv}{injektiv}{Jedes der Zielmenge höchstens ein Urbild}
+ \item[Surjektiv] Jedes Element der Zielmenge hat mindestens ein Urbild, kein Element der Zielmenge ist unerreichbar.
+\ankinote{surjektiv}{surjektiv}{Jedes der Zielmenge mindestens ein Urbild}
+ \item[Bijektiv] Sowohl Injektiv als auch Surjektiv. Jedes Element der Zielmenge ist durch genau ein Element der Definitionsmenge zu erreichen.
+\ankinote{bijektiv}{bijektiv}{injektiv und surjektiv; jedes Element Zielmenge genau ein Element Definitionsmenge}
+\end{description}
+
+
+\end{document}
