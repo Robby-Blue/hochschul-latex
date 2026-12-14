@@ -1,0 +1,9 @@
+def main() {
+  document(
+    titlepage=titlepage(
+      title="Verwaltungshandeln",
+    )
+  ) {
+    use_sec("erfüllung")
+  }
+}
