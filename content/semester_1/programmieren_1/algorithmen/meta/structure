@@ -1,0 +1,9 @@
+def main() {
+  document(
+    titlepage=titlepage(
+      title="Algorithmen",
+    )
+  ) {
+    use_sec("suchen")
+  }
+}

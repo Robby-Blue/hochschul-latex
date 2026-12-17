@@ -1,0 +1,52 @@
+\documentclass{article}
+\usepackage{/globals/code}
+\usepackage{/globals/anki}
+\ankiprefix{suchen}
+\ankitopic{Suchalgorithmen}
+\begin{document}
+\section{Suchalgorithmen}
+Es werden Arrays nach bestimmten Elementen durchsucht. Die lineare und die binäre Suche wurden bereits weiter in Einführung Informatik beschrieben.
+
+\subsection{Lineare Suche}
+Es werden alle Elemente, vom Anfang bis zum Ende des Arrays, durchgesucht
+\begin{sourcecode}{java}
+public static int lineareSuche(int[] arr, int val) {
+    for (int i = 0; i < a.length; i++) {
+        if (arr[i] == val) {
+            return i;
+        }
+    }
+    return -1;
+}
+\end{sourcecode}
+
+\subsection{Binäre Suche}
+Es werden obere und untere Grenzen gesetzt, in der Mitte nachgeschaut, und dem gefundenen Wert entsprechend die Grenzen verändert.
+\begin{sourcecode}{java}
+public static int binäreSuche(int[] arr, int val) {
+    int l = 0;
+    int r = arr.length - 1 ;
+    while (l <= r) {
+        int mid = (l + r) / 2;
+        if (arr[mid] == val) {
+            return i;
+        } else if (arr[mid] > val) {
+            r = mid - 1;
+        } else {
+            l = mid + 1;
+        }
+    }
+    return -1;
+}
+\end{sourcecode}
+
+\subsection{Interpolationssuche}
+Die Interpolationssuche ist eine veränderte Version der binären Suche. Der einzige Unterschied ist die berechnung von \ilsourecode{mid}; hier ist 
+\[
+ \text{mid} = l + (r-l) * \frac{\text{val} - \text{arr}_l}{\text{arr}_r - \text{arr}_l}
+\]
+Hier wird interpoliert wo ungefähr die zu suchende Zahl wäre wenn die Elemente im Array gleichmäßig verteilt wären. Dabei wird, ausgehend vom Anfang vom unbekannten Bereich aus, berechnet und addiert wie viele Elemente die Zahl vermutlich innerhalb des gleichen Bereichs entfernt ist. Dies ist die Länge des Bereichts, skaliert mit der Entfernung als Dezimalzahl (die wertliche Entfernung zwischen der Zahl und dem Anfang, von der wertlichen Entfernung zwischen dem Ende und dem Anfang).
+\ankinote{intsuche-m}{Interpolationssuche mid}{\[\text{mid} = l + (r-l) * \frac{\text{val} - \text{arr}_l}{\text{arr}_r - \text{arr}_l}\]}
+Wenn das Array so ungleichmäßig wie möglich aufgebaut ist und somit jeder berechnung von \ilsourecode{mid} so unoptimal wie möglich ist, kann dies $O(n)$ sein. Im durchschnitt ist es $O(\log \log n)$
+\ankinote{intsuche-o}{Interpolationssuche O( )}{avg O(log log n), worst O(n)}
+\end{document}
