@@ -41,12 +41,12 @@ public static int binäreSuche(int[] arr, int val) {
 \end{sourcecode}
 
 \subsection{Interpolationssuche}
-Die Interpolationssuche ist eine veränderte Version der binären Suche. Der einzige Unterschied ist die berechnung von \ilsourecode{mid}; hier ist 
+Die Interpolationssuche ist eine veränderte Version der binären Suche. Der einzige Unterschied ist die berechnung von \ilsourcecode{mid}; hier ist 
 \[
  \text{mid} = l + (r-l) * \frac{\text{val} - \text{arr}_l}{\text{arr}_r - \text{arr}_l}
 \]
 Hier wird interpoliert wo ungefähr die zu suchende Zahl wäre wenn die Elemente im Array gleichmäßig verteilt wären. Dabei wird, ausgehend vom Anfang vom unbekannten Bereich aus, berechnet und addiert wie viele Elemente die Zahl vermutlich innerhalb des gleichen Bereichs entfernt ist. Dies ist die Länge des Bereichts, skaliert mit der Entfernung als Dezimalzahl (die wertliche Entfernung zwischen der Zahl und dem Anfang, von der wertlichen Entfernung zwischen dem Ende und dem Anfang).
 \ankinote{intsuche-m}{Interpolationssuche mid}{\[\text{mid} = l + (r-l) * \frac{\text{val} - \text{arr}_l}{\text{arr}_r - \text{arr}_l}\]}
-Wenn das Array so ungleichmäßig wie möglich aufgebaut ist und somit jeder berechnung von \ilsourecode{mid} so unoptimal wie möglich ist, kann dies $O(n)$ sein. Im durchschnitt ist es $O(\log \log n)$
+Wenn das Array so ungleichmäßig wie möglich aufgebaut ist und somit jeder berechnung von \ilsourcecode{mid} so unoptimal wie möglich ist, kann dies $O(n)$ sein. Im durchschnitt ist es $O(\log \log n)$
 \ankinote{intsuche-o}{Interpolationssuche O( )}{avg O(log log n), worst O(n)}
 \end{document}

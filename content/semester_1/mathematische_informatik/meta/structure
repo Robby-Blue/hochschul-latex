@@ -6,7 +6,7 @@ def main() {
       id="VIF-141-02"
     )
   ) {
-    use_doc(path="zahlen")
+    use_doc(path="zahlensysteme")
     use_doc(path="logik")
     use_doc(path="mengen")
   }

@@ -11,7 +11,7 @@
 Sortieralgorithmen nehmen ein Array an vergleichbaren Elementen an, vergleichen und tauschen sie und bringen die Elemente in die richtige Reihenfolge.
 
 \subsection{Bubble Sort I}
-\zreference{\href{https://www.youtube.com/watch?v=k4RRi_ntQc8}{The Bubble Sort would the wrong way to go}}
+\zreference{\href{https://www.youtube.com/watch?v=k4RRi_ntQc8}{The Bubble Sort would be the wrong way to go}}
 Es gibt zwei Zählervariablen; \ilsourcecode{i} zählt von $0$ bis $n-1$, \ilsourcecode{j} zählt von $i+1$ bis $n$.
 \ankinote{bubble1}{Bubble Sort I}{i=0..n-1; j=i+1..n}
 
@@ -46,5 +46,8 @@ Sobald beide Zeiger Zahlen gefunden haben die getauscht werden müssen, werden s
 
 Sobald \ilsourcecode{i<=j} wird das Pivotelement mit \ilsourcecode{j} getauscht.
 \ankinote{qs}{Quick Sort}{Erste Elem als Pivot, i=1, j=n-1, immer bewegen bis tauschbares Elem, wenn tauschen. Wenn kreuzen, Pivot und j tauschen}
+
+\subsection{Merge Sort}
+Das Array wird wiederholt in zwei geteilt, bis es in eine vielzahl an einelementigen Teilarrays unterteilt wurde. Ab diesem Zeitpunkt werden immer die zwei zusammengehörenden Teilarrays wieder zusammengefügt, aber nicht in der gleichen Reihenfolge in der sie vorher waren, sondern so dass sie sortiert sind. Es wird sich das erste Element beider Arrays angeguckt, das kleinere Element rausgenommen, und zum Endarray hinzugefügt. Dies wird wiederholt, bis alle Teilarrays in eine sortierte Version des Gesamtarrays zusammengefügt wurden.
 
 \end{document}

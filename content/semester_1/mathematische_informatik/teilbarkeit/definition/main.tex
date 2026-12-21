@@ -1,0 +1,45 @@
+\documentclass{article}
+\usepackage{/globals/math}
+\usepackage{/globals/de}
+\usepackage{/globals/anki}
+\ankiprefix{teilbarkeit}
+\ankitopic{Teilbarkeit}
+\begin{document}
+\section{Definition}
+Eine Zahl $a$ teilt eine andere Zahl $b$, $a \mid b$, wenn es ein $n \in \Z$ gibt, so dass $b = n * a$.
+
+Wenn $a$ aber $b$ nicht teilt, dann gibt es bei der Division einen Rest.
+\[
+ q = a \stext{div} b \ddtext{und} r = a \bmod b
+\]
+
+Teilbarkeit ist reflexiv; jede Zahl teilt sich selbst, und transitiv; wenn $a \mid b$ und $b \mid c$, dann $a \mid c$. Innerhalb von $\N$ sind die Relationen auch antisymmetrisch, somit eine Halbordnung.
+
+Ist $a \mid b$ und $c \mid d$, so ist $ac \mid bd$.
+
+\subsection{Regeln}
+Die Teilbarkeitsregeln der meisten Zahlen sind offensichtlich oder bereits bekannt.
+\begin{description}
+ \item[4] Die letzten beiden Ziffern als Zahl sind durch 4 teilbar.
+ \item[6] Die Zahl ist durch 2 und 3 teilbar.
+ \item[8] Die letzten drei Ziffern als Zahl sind durch 8 teilbar.
+ \item[9] Die Quersumme ist durch 9 teilbar.
+\end{description}
+
+\subsection{Mengen}
+\begin{description}
+ \item[Teilermengen] Die Menge $T_n$ ist die Teilermenge von $n$, die Menge aller Zahlen durch die $n$ teilbar ist.
+ \item[Vielfache] Die Menge $V_n$ ist die Menge aller vielfachen von $n$; so dass jede Zahl der Menge durch $n$ teilbar ist. 
+\end{description}
+
+\subsection{Restklassen}
+Zwei Zahlen $a$ und $b$ sind kongruent module $n$ wenn $a \bmod n = b \bmod n$.
+\[
+ a \equiv b \tpmod{n}
+\]
+
+Alle Zahlen die kongruent modulo $n$ sind werden in einer Restklasse zusammengefasst.
+\[
+ [a]_n = \{b \dvert a \equiv b \tpmod{n}\}
+\]
+\end{document}

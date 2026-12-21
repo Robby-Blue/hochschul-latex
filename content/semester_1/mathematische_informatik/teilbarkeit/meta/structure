@@ -1,0 +1,10 @@
+def main() {
+  document(
+    titlepage=titlepage(
+      title="Teilbarkeit",
+    )
+  ) {
+    use_sec("definition")
+    use_sec("ggt-kgv")
+  }
+}
