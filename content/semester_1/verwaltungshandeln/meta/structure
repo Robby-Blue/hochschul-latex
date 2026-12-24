@@ -8,6 +8,6 @@ def main() {
   ) {
     use_doc(path="grundlagen")
     use_doc(path="kern")
-    use_doc(path="reform")
+    use_doc(path="reformen")
   }
 }
