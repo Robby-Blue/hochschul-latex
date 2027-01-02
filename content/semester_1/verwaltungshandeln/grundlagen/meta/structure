@@ -10,5 +10,10 @@ def main() {
     use_sec("staat")
     use_sec("art20")
     use_sec("bürokratie")
+    use_sec("aufbau")
+    use_sec("aufgaben")
+    use_sec("haushalt")
+    use_sec("güter")
+    use_sec("geschichte")
   }
 }

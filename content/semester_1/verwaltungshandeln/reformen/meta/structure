@@ -5,5 +5,9 @@ def main() {
     )
   ) {
     use_sec("definition")
+    use_sec("umsetzung")
+    use_sec("npm")
+    use_sec("nsm")
+    use_sec("pcg")
   }
 }

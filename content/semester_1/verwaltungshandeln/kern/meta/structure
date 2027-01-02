@@ -5,5 +5,7 @@ def main() {
     )
   ) {
     use_sec("erfüllung")
+    use_sec("verwaltungsverfahren")
+    use_sec("verwaltungsakte")
   }
 }
